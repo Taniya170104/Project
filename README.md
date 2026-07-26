@@ -59,15 +59,6 @@ Fullstack-Web Application
 ## Desktop View
 ![image](https://github.com/rohit7979/Spotify-Strategists_022/blob/main/images/desktop_view.png)
 
-## Contributors
-
-Thanks to these wonderful people who have contributed to this project:
-
-- Team-Lead [Rohit Verma](https://github.com/rohit7979)
-- Collab-1 [Arnab Baruah](https://github.com/arnabBaruah009)
-- Collab-2 [Rakesh Rodda](https://github.com/RtoRakesh)
-- Collab-3 [Rutvik Pethe](https://github.com/Rutvik020302)
-- Collab-4 [Syed Fahad Ali](https://github.com/SyedFahadAli1)
 
 ## Acknowledgments
 
