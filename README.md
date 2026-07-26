@@ -1,9 +1,9 @@
-# Spotify-Strategists_022
+# FWRD.com
 Construct week project work
 
 # Project Title
 
-**Spotify-Strategists_022-> FWRD.com #lookFWRD**
+** FWRD.com #lookFWRD**
 
 ## Introduction
 **FWRD.com** Translating the traditional brick-and-mortar boutique into a singular online shopping experience. FWRD transcends traditional e-commerce with its combination of first-class customer service and elusive roster of designers. Ranging from iconic maisons de couture to the latest emerging talents, all of style's leading names are here, shot in ever-evolving and striking editorial imagery.
